@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+.vscode/
+.idea/
+/logs/
+/device/models/*.task
+/tests/fixtures/
+/backups/
+/docs/handoff/*.zip
+/dist/
