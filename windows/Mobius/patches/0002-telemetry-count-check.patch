@@ -1,0 +1,60 @@
+--- a/mobius/cnt_man.js
++++ b/mobius/cnt_man.js
+@@ -86,20 +86,43 @@
+ // });
+ 
++const ROBOT_TELEMETRY = '/Mobius/aiot_virtual_robot/telemetry';
++const TELEMETRY_SCAN_INTERVAL_MS = 5000;
++const TELEMETRY_SCAN_MAX_SKIPS = 16;
++const TELEMETRY_SCAN_ROW_HEADROOM = 1024;
++const TELEMETRY_SCAN_BYTE_HEADROOM = 128 * 1024 * 1024;
++let telemetrySnapshot = null;
++
+ exports.put = function(connection, bodyString) {
+-    var resource_Obj = JSON.parse(bodyString);
+-    setTimeout((connection, resource_Obj) => {
+-        var rootnm = Object.keys(resource_Obj)[0];
+-        db_sql.get_cni_count(connection, resource_Obj[rootnm], (cni, cbs, st) => {
+-            var resBody = {};
+-            resBody[resource_Obj[rootnm].ri] = {
+-                cni: cni,
+-                cbs: cbs,
+-                st: st
+-            };
+-            console.log(resBody);
+-            resource_Obj = null;
+-            resBody = null;
++    const resource = JSON.parse(bodyString);
++    const container = resource[Object.keys(resource)[0]];
++    const isTelemetry = container.ri === ROBOT_TELEMETRY;
++    const maxRecords = Number(container.mni);
++    const maxBytes = Number(container.mbs);
++    const checkedAt = Date.now();
++
++    // Only reuse an exact count for a short, bounded burst while both limits are far away.
++    if (isTelemetry && telemetrySnapshot && telemetrySnapshot.expiresAt > checkedAt &&
++            telemetrySnapshot.remaining > 0 && telemetrySnapshot.maxRecords === maxRecords &&
++            telemetrySnapshot.maxBytes === maxBytes) {
++        telemetrySnapshot.remaining--;
++        return;
++    }
++    if (isTelemetry) {
++        telemetrySnapshot = null;
++    }
++
++    setTimeout(() => {
++        db_sql.get_cni_count(connection, container, (cni, cbs, st) => {
++            if (isTelemetry && [cni, cbs, maxRecords, maxBytes].every(Number.isSafeInteger) &&
++                    cni >= 0 && cbs >= 0 && maxRecords - cni > TELEMETRY_SCAN_ROW_HEADROOM &&
++                    maxBytes - cbs > TELEMETRY_SCAN_BYTE_HEADROOM) {
++                telemetrySnapshot = {
++                    expiresAt: checkedAt + TELEMETRY_SCAN_INTERVAL_MS,
++                    remaining: TELEMETRY_SCAN_MAX_SKIPS, maxRecords, maxBytes
++                };
++            }
++            console.log({[container.ri]: {cni, cbs, st}});
+         });
+-    }, 0, connection, resource_Obj);
++    }, 0);
+ };
+ //

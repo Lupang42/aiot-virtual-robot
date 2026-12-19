@@ -1,0 +1,34 @@
+--- a/app.js
++++ b/app.js
+@@ -125,6 +125,9 @@
+ if (use_clustering) {
+     if (cluster.isMaster) {
+-        cluster.on('death', (worker) => {
+-            console.log('worker' + worker.pid + ' died --> start again');
++        cluster.on('exit', (worker, code, signal) => {
++            if (worker.exitedAfterDisconnect || signal === 'SIGINT' || signal === 'SIGTERM') {
++                return;
++            }
++            console.error('Mobius HTTP worker ' + worker.id + ' exited (code=' + code + ', signal=' + signal + '). Starting replacement.');
+             cluster.fork();
+         });
+@@ -1800,13 +1803,12 @@
+         request.body = fullBody;
+ 
++        if (!request.headers.hasOwnProperty('binding')) {
++            request.headers['binding'] = 'H';
++        }
++        // The response can finish before the statistics connection is acquired.
++        const binding = request.headers['binding'];
+         db.getConnection((code, connection) => {
+             if (code === '200') {
+-                if (!request.headers.hasOwnProperty('binding')) {
+-                    request.headers['binding'] = 'H';
+-                }
+-
+-                db_sql.set_hit(connection, request.headers['binding'], (err, results) => {
+-                    results = null;
+-
++                db_sql.set_hit(connection, binding, () => {
+                     connection.release();
+                 });

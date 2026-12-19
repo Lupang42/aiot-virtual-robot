@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "allow_edit": true,
+  "plugins": [
+    "data:text/javascript;base64,CihmdW5jdGlvbiAoKSB7CiAgICAidXNlIHN0cmljdCI7CiAgICBmdW5jdGlvbiByZWFkKHVybCwgaGVhZGVycywgc2lnbmFsKSB7CiAgICAgICAgdmFyIHJlcXVlc3RIZWFkZXJzID0gbmV3IEhlYWRlcnMoKTsKICAgICAgICBoZWFkZXJzLmZvckVhY2goZnVuY3Rpb24gKGhlYWRlcikgewogICAgICAgICAgICBpZiAoaGVhZGVyLm5hbWUudG9Mb3dlckNhc2UoKSAhPT0gIngtbTJtLXJpIikgcmVxdWVzdEhlYWRlcnMuc2V0KGhlYWRlci5uYW1lLCBoZWFkZXIudmFsdWUpOwogICAgICAgIH0pOwogICAgICAgIHJlcXVlc3RIZWFkZXJzLnNldCgiWC1NMk0tUkkiLCAiZnJlZWJvYXJkLSIgKyBEYXRlLm5vdygpICsgIi0iICsgTWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc2xpY2UoMikpOwogICAgICAgIHJldHVybiBmZXRjaCh1cmwsIHttZXRob2Q6ICJHRVQiLCBoZWFkZXJzOiByZXF1ZXN0SGVhZGVycywgc2lnbmFsOiBzaWduYWx9KTsKICAgIH0KCiAgICBmdW5jdGlvbiBkYXRhc291cmNlKHNldHRpbmdzLCBzaG93KSB7CiAgICAgICAgdmFyIGFjdGl2ZSA9IG51bGwsIHRpbWVyID0gbnVsbDsKICAgICAgICBmdW5jdGlvbiBzdG9wKCkgewogICAgICAgICAgICBjbGVhckludGVydmFsKHRpbWVyKTsKICAgICAgICAgICAgdmFyIG9sZCA9IGFjdGl2ZTsKICAgICAgICAgICAgYWN0aXZlID0gbnVsbDsKICAgICAgICAgICAgaWYgKG9sZCkgb2xkLmFib3J0KCk7CiAgICAgICAgfQogICAgICAgIHRoaXMudXBkYXRlTm93ID0gYXN5bmMgZnVuY3Rpb24gKCkgewogICAgICAgICAgICBpZiAoYWN0aXZlKSByZXR1cm47CiAgICAgICAgICAgIHZhciBjb250cm9sbGVyID0gbmV3IEFib3J0Q29udHJvbGxlcigpOwogICAgICAgICAgICBhY3RpdmUgPSBjb250cm9sbGVyOwogICAgICAgICAgICB2YXIgdGltZW91dCA9IHNldFRpbWVvdXQoZnVuY3Rpb24gKCkgeyBjb250cm9sbGVyLmFib3J0KCk7IH0sIDQwMDApOwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFyIHNvdXJjZSA9IG5ldyBVUkwoc2V0dGluZ3MudXJsKTsKICAgICAgICAgICAgICAgIGlmIChzb3VyY2Uub3JpZ2luICE9PSAiaHR0cDovLzEyNy4wLjAuMTo3NTc5IikgdGhyb3cgRXJyb3IoIk1vYml1cyDso7zshowg7ZmV7J24Iik7CiAgICAgICAgICAgICAgICB2YXIgaGVhZGVycyA9IHNldHRpbmdzLmhlYWRlcnMgfHwgW107CiAgICAgICAgICAgICAgICB2YXIgcmVzcG9uc2UgPSBhd2FpdCByZWFkKHNvdXJjZS5ocmVmLCBoZWFkZXJzLCBjb250cm9sbGVyLnNpZ25hbCk7CiAgICAgICAgICAgICAgICBpZiAocmVzcG9uc2Uuc3RhdHVzID09PSA0MDQpIHRocm93IEVycm9yKCLrjbDsnbTthLAg7JeG7J2MIik7CiAgICAgICAgICAgICAgICBpZiAoIXJlc3BvbnNlLm9rKSB0aHJvdyBFcnJvcigiSFRUUCAiICsgcmVzcG9uc2Uuc3RhdHVzKTsKICAgICAgICAgICAgICAgIHZhciBkYXRhID0gYXdhaXQgcmVzcG9uc2UuanNvbigpOwogICAgICAgICAgICAgICAgdmFyIGNpbiA9IGRhdGFbIm0ybTpjaW4iXTsKICAgICAgICAgICAgICAgIGlmICghY2luIHx8IGNpbi5jb24gPT0gbnVsbCkgdGhyb3cgRXJyb3IoIkNJTiDsl4bsnYwiKTsKICAgICAgICAgICAgICAgIGlmIChzZXR0aW5ncy5jaGVja19jYW5jZWwpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgcHJvZ3JhbSA9IHR5cGVvZiBjaW4uY29uID09PSAic3RyaW5nIiA/IEpTT04ucGFyc2UoY2luLmNvbikgOiBjaW4uY29uOwogICAgICAgICAgICAgICAgICAgIGlmIChwcm9ncmFtICYmIHByb2dyYW0uYXBwcm92ZWQgPT09IHRydWUgJiYgL15bYS1mMC05XXszMn0kLy50ZXN0KHByb2dyYW0ucHJvZ3JhbV9pZCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciBjYW5jZWxVcmwgPSBuZXcgVVJMKCJjYW5jZWwtIiArIHByb2dyYW0ucHJvZ3JhbV9pZCwgc291cmNlKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciBjYW5jZWwgPSBhd2FpdCByZWFkKGNhbmNlbFVybC5ocmVmLCBoZWFkZXJzLCBjb250cm9sbGVyLnNpZ25hbCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoY2FuY2VsLm9rKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHJlY29yZCA9IChhd2FpdCBjYW5jZWwuanNvbigpKVsibTJtOmNpbiJdLmNvbjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgc3RhdHVzID0gdHlwZW9mIHJlY29yZCA9PT0gInN0cmluZyIgPyBKU09OLnBhcnNlKHJlY29yZCkgOiByZWNvcmQ7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHN0YXR1cy5hcHByb3ZlZCA9PT0gZmFsc2UgJiYgc3RhdHVzLnByb2dyYW1faWQgPT09IHByb2dyYW0ucHJvZ3JhbV9pZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkYXRhLmRhc2hib2FyZF9wcm9ncmFtX3N0YXRlID0gIkNBTkNFTExFRCI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmIChjYW5jZWwuc3RhdHVzICE9PSA0MDQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkYXRhLmRhc2hib2FyZF9wcm9ncmFtX3N0YXRlID0gIu2ZleyduCDrtojqsIAiOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgZGF0YS5kYXNoYm9hcmRfcHJvZ3JhbV9zdGF0ZSA9ICLtmZXsnbgg67aI6rCAIjsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChhY3RpdmUgPT09IGNvbnRyb2xsZXIpIHNob3coZGF0YSk7CiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgICAgICAgICBpZiAoYWN0aXZlID09PSBjb250cm9sbGVyKSBzaG93KHtkYXNoYm9hcmRfZXJyb3I6CiAgICAgICAgICAgICAgICAgICAgZXJyb3IubmFtZSA9PT0gIkFib3J0RXJyb3IiID8gIuyhsO2ajCDsp4Dsl7AiIDoKICAgICAgICAgICAgICAgICAgICBlcnJvciBpbnN0YW5jZW9mIFR5cGVFcnJvciA/ICLsl7DqsrAg64yA6riwIiA6IGVycm9yLm1lc3NhZ2V9KTsKICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGNsZWFyVGltZW91dCh0aW1lb3V0KTsKICAgICAgICAgICAgICAgIGlmIChhY3RpdmUgPT09IGNvbnRyb2xsZXIpIGFjdGl2ZSA9IG51bGw7CiAgICAgICAgICAgIH0KICAgICAgICB9OwogICAgICAgIHRoaXMub25EaXNwb3NlID0gc3RvcDsKICAgICAgICB2YXIgc2VsZiA9IHRoaXM7CiAgICAgICAgZnVuY3Rpb24gc3RhcnQoKSB7CiAgICAgICAgICAgIHRpbWVyID0gc2V0SW50ZXJ2YWwoc2VsZi51cGRhdGVOb3csIE1hdGgubWF4KDEsIE51bWJlcihzZXR0aW5ncy5yZWZyZXNoKSB8fCAyKSAqIDEwMDApOwogICAgICAgICAgICBzZWxmLnVwZGF0ZU5vdygpOwogICAgICAgIH0KICAgICAgICB0aGlzLm9uU2V0dGluZ3NDaGFuZ2VkID0gZnVuY3Rpb24gKHZhbHVlKSB7CiAgICAgICAgICAgIHN0b3AoKTsKICAgICAgICAgICAgc2V0dGluZ3MgPSB2YWx1ZTsKICAgICAgICAgICAgc3RhcnQoKTsKICAgICAgICB9OwogICAgICAgIHN0YXJ0KCk7CiAgICB9CgogICAgZnJlZWJvYXJkLmxvYWREYXRhc291cmNlUGx1Z2luKHsKICAgICAgICB0eXBlX25hbWU6ICJhaW90X21vYml1c19odHRwIiwKICAgICAgICBkaXNwbGF5X25hbWU6ICJNb2JpdXMgSFRUUCAoTG9jYWwpIiwKICAgICAgICBzZXR0aW5nczogWwogICAgICAgICAgICB7bmFtZTogInVybCIsIGRpc3BsYXlfbmFtZTogIkxhdGVzdCBDSU4gVVJMIiwgdHlwZTogInRleHQifSwKICAgICAgICAgICAge25hbWU6ICJyZWZyZXNoIiwgZGlzcGxheV9uYW1lOiAiUmVmcmVzaCBFdmVyeSIsIHR5cGU6ICJudW1iZXIiLCBzdWZmaXg6ICJzZWNvbmRzIn0sCiAgICAgICAgICAgIHtuYW1lOiAiaGVhZGVycyIsIGRpc3BsYXlfbmFtZTogIkhlYWRlcnMiLCB0eXBlOiAiYXJyYXkiLCBzZXR0aW5nczogWwogICAgICAgICAgICAgICAge25hbWU6ICJuYW1lIiwgZGlzcGxheV9uYW1lOiAiTmFtZSIsIHR5cGU6ICJ0ZXh0In0sCiAgICAgICAgICAgICAgICB7bmFtZTogInZhbHVlIiwgZGlzcGxheV9uYW1lOiAiVmFsdWUiLCB0eXBlOiAidGV4dCJ9CiAgICAgICAgICAgIF19LAogICAgICAgICAgICB7bmFtZTogImNoZWNrX2NhbmNlbCIsIGRpc3BsYXlfbmFtZTogIkNoZWNrIHByb2dyYW0gY2FuY2VsbGF0aW9uIiwgdHlwZTogImJvb2xlYW4ifQogICAgICAgIF0sCiAgICAgICAgbmV3SW5zdGFuY2U6IGZ1bmN0aW9uIChzZXR0aW5ncywgY3JlYXRlZCwgc2hvdykgeyBjcmVhdGVkKG5ldyBkYXRhc291cmNlKHNldHRpbmdzLCBzaG93KSk7IH0KICAgIH0pOwp9KCkpOwo="
+  ],
+  "columns": 3,
+  "datasources": [
+    {
+      "name": "Hand",
+      "type": "aiot_mobius_http",
+      "settings": {
+        "url": "http://127.0.0.1:7579/Mobius/aiot_virtual_robot/telemetry/la",
+        "refresh": 2,
+        "headers": [
+          {
+            "name": "Accept",
+            "value": "application/json"
+          },
+          {
+            "name": "X-M2M-Origin",
+            "value": "YOUR_MOBIUS_ORIGIN"
+          },
+          {
+            "name": "X-M2M-RVI",
+            "value": "2a"
+          }
+        ],
+        "check_cancel": false
+      }
+    },
+    {
+      "name": "Robot",
+      "type": "aiot_mobius_http",
+      "settings": {
+        "url": "http://127.0.0.1:7579/Mobius/aiot_virtual_robot/robot_status/la",
+        "refresh": 2,
+        "headers": [
+          {
+            "name": "Accept",
+            "value": "application/json"
+          },
+          {
+            "name": "X-M2M-Origin",
+            "value": "YOUR_MOBIUS_ORIGIN"
+          },
+          {
+            "name": "X-M2M-RVI",
+            "value": "2a"
+          }
+        ],
+        "check_cancel": false
+      }
+    },
+    {
+      "name": "Program",
+      "type": "aiot_mobius_http",
+      "settings": {
+        "url": "http://127.0.0.1:7579/Mobius/aiot_virtual_robot/programs/la",
+        "refresh": 5,
+        "headers": [
+          {
+            "name": "Accept",
+            "value": "application/json"
+          },
+          {
+            "name": "X-M2M-Origin",
+            "value": "YOUR_MOBIUS_ORIGIN"
+          },
+          {
+            "name": "X-M2M-RVI",
+            "value": "2a"
+          }
+        ],
+        "check_cancel": true
+      }
+    }
+  ],
+  "panes": [
+    {
+      "title": "손동작 인식",
+      "col": {
+        "3": 1
+      },
+      "row": {
+        "3": 1
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "인식 제스처",
+            "size": "big",
+            "value": "var d = datasources[\"Hand\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return c.hand_detected === false ? \"NO HAND\" : (c.gesture || \"NONE\");",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "인식 신뢰도",
+            "size": "regular",
+            "value": "var d = datasources[\"Hand\"]; if (!d || !d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return typeof c.confidence === \"number\" ? Math.round(c.confidence * 100) : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": "%"
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "AI 추론 시간",
+            "size": "regular",
+            "value": "var d = datasources[\"Hand\"]; if (!d || !d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return typeof c.inference_ms === \"number\" ? Math.round(c.inference_ms * 10) / 10 : \"—\";",
+            "sparkline": true,
+            "animate": false,
+            "units": "ms"
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "입력 장치",
+            "size": "regular",
+            "value": "var d = datasources[\"Hand\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return c.device_id || \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": "가상 로봇 작업 상태",
+      "col": {
+        "3": 2
+      },
+      "row": {
+        "3": 1
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "제어 상태",
+            "size": "big",
+            "value": "var d = datasources[\"Robot\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return c.active === true ? \"ACTIVE\" : c.active === false ? \"PAUSED\" : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "작업 모드",
+            "size": "regular",
+            "value": "var d = datasources[\"Robot\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return typeof c.job === \"string\" ? ({\"REC\":\"RECORDING\",\"RETURN\":\"RETURN\",\"LOOP\":\"LOOP\",\"SAVED\":\"SAVED\",\"\":\"IDLE\"}[c.job] || c.job) : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "화물 상태",
+            "size": "regular",
+            "value": "var d = datasources[\"Robot\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return c.robot && typeof c.robot.cargo === \"string\" ? ({\"ground\":\"GROUND\",\"carrying\":\"CARRYING\",\"placed\":\"PLACED\"}[c.robot.cargo] || c.robot.cargo) : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "최근 동작 상태",
+            "size": "regular",
+            "value": "var d = datasources[\"Robot\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return typeof c.walking === \"boolean\" ? (c.walking ? \"MOVING\" : \"STOPPED\") : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": "작업 재현 및 결과",
+      "col": {
+        "3": 3
+      },
+      "row": {
+        "3": 1
+      },
+      "col_width": 1,
+      "widgets": [
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "상자 반출 수량",
+            "size": "big",
+            "value": "var d = datasources[\"Robot\"]; if (!d || !d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return typeof c.out === \"number\" ? c.out : \"—\";",
+            "sparkline": true,
+            "animate": false,
+            "units": "개"
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "조회된 작업 상태",
+            "size": "regular",
+            "value": "var d = datasources[\"Program\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; if (d.dashboard_program_state) return d.dashboard_program_state; return c.approved === true ? \"APPROVED\" : c.approved === false ? \"CANCELLED\" : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "조회된 작업 ID (뒤 8자리)",
+            "size": "regular",
+            "value": "var d = datasources[\"Program\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return typeof c.program_id === \"string\" ? c.program_id.slice(-8) : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        },
+        {
+          "type": "text_widget",
+          "settings": {
+            "title": "최근 상태 기록 시각 (KST)",
+            "size": "regular",
+            "value": "var d = datasources[\"Robot\"]; if (!d) return \"연결 대기\"; if (d.dashboard_error) return d.dashboard_error; if (!d[\"m2m:cin\"]) return \"—\"; var c = d[\"m2m:cin\"][\"con\"]; if (typeof c === \"string\") {try { c = JSON.parse(c); } catch (e) { return \"—\"; }} if (!c || typeof c !== \"object\") return \"—\"; return c.at && !isNaN(Date.parse(c.at)) ? new Date(Date.parse(c.at)+9*3600000).toISOString().slice(11,19) : \"—\";",
+            "sparkline": false,
+            "animate": false,
+            "units": ""
+          }
+        }
+      ]
+    }
+  ]
+}

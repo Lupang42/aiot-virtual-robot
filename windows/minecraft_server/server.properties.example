@@ -1,0 +1,5 @@
+difficulty=peaceful
+enable-rcon=false
+level-name=world
+online-mode=true
+server-port=25565

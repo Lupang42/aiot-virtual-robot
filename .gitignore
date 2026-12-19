@@ -6,9 +6,10 @@ __pycache__/
 .env.*
 .vscode/
 .idea/
-/logs/
-/device/models/*.task
-/tests/fixtures/
-/backups/
-/docs/handoff/*.zip
-/dist/
+node_modules/
+logs/
+backups/
+dist/
+tests/fixtures/
+*.pem
+*.key
